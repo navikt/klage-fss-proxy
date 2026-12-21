@@ -1,10 +1,11 @@
 # klage-fss-proxy
-Proxy for klage apper til systemer i FSS
 
-# Linting and verification
+Ikke lenger i bruk. Repoet er arkivert.
 
-This project uses ktlint and detekt for linting and static code analysis. See internal Confluence page for Team Klage for more info.
+Appen var en proxy fra klage-appene i GCP til Klanke (Infotrygd) og foerstesidegenerator i FSS.
 
-# Contact
+- kabal-api og kabin-api kaller Klanke direkte.
+- I dev kaller de klanke-mock direkte.
+- klage-dittnav-api kaller foerstesidegenerator direkte.
 
-Visit us in #team-klage-værsågod on Slack if you have questions about the application.
+Workflowene for bygg og deploy er fjernet, slik at appen ikke deployes på nytt.
